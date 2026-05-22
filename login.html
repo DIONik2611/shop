@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Вход — Авоська</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <p class="brand"><strong>Авоська</strong></p>
+        <ul>
+          <li><a href="./index.html">Каталог</a></li>
+          <li><a href="./orders.html">Мои заказы</a></li>
+          <li><a href="./admin.html" data-auth-admin style="display:none">Админ</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="btn secondary" href="./register.html">Регистрация</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <h1>Вход</h1>
+      <div class="panel" style="max-width:560px">
+        <form data-form="login" action="#" method="post" novalidate>
+          <div class="field">
+            <label>Логин</label>
+            <input name="login" data-validate="login" required />
+            <p class="hint">Введите ваш логин.</p>
+            <p class="error" style="display:none">Неверный логин.</p>
+          </div>
+          <div class="field">
+            <label>Пароль</label>
+            <input type="password" name="password" data-validate="password" required />
+            <p class="hint">Минимум 4 символа.</p>
+            <p class="error" style="display:none">Пароль слишком короткий.</p>
+          </div>
+          <div style="display:flex; gap:10px; align-items:center;">
+            <button class="btn" type="submit">Войти</button>
+          </div>
+          <p class="hint">Доступ в админ-панель: логин <strong>sklad</strong>, пароль <strong>123qwe</strong>. Кнопка «Админ» появится после входа.</p>
+        </form>
+      </div>
+    </main>
+    <footer class="container">
+      <p>© 2024–2025 «Авоська»</p>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+  </html>
